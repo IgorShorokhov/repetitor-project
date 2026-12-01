@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Education — Кабинет онлайн-обучения</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='14' y='3' width='4' height='8' rx='2' fill='%233AB659'/%3E%3Crect x='14' y='21' width='4' height='8' rx='2' fill='%230085D7'/%3E%3Crect x='3' y='14' width='8' height='4' rx='2' fill='%23F59E0B'/%3E%3Crect x='21' y='14' width='8' height='4' rx='2' fill='%238B5CF6'/%3E%3Crect x='6.5' y='6.5' width='4' height='7' rx='2' transform='rotate(-45 8.5 10)' fill='%23EC4899'/%3E%3Crect x='21.5' y='18.5' width='4' height='7' rx='2' transform='rotate(-45 23.5 22)' fill='%2310B981'/%3E%3Crect x='21.5' y='6.5' width='4' height='7' rx='2' transform='rotate(45 23.5 10)' fill='%233B82F6'/%3E%3Crect x='6.5' y='18.5' width='4' height='7' rx='2' transform='rotate(45 8.5 22)' fill='%23EF4444'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="/styles/tokens.css" />
+  <link rel="stylesheet" href="/styles/base.css" />
+  <link rel="stylesheet" href="/styles/layout.css" />
+  <link rel="stylesheet" href="/styles/components.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <div class="boot-loader" role="status" aria-live="polite">
+      <div class="boot-spinner" aria-hidden="true"></div>
+      <span>Загрузка учебного кабинета...</span>
+    </div>
+  </div>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

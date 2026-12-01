@@ -1,0 +1,84 @@
+:root {
+  /* Palette: iSpring Clean White, Emerald Green & Slate Graphite */
+  --bg-canvas: #f7f9fc;
+  --bg-surface: #ffffff;
+  --bg-rail: #ffffff;
+  --bg-muted: #f2f4f8;
+  --bg-hover: #f4f7fb;
+
+  --ink-primary: #3e464a;
+  --ink-secondary: #595e66;
+  --ink-muted: #727a84;
+
+  --border-subtle: #e5e8ee;
+  --border-strong: #cfd6e2;
+
+  /* iSpring Emerald & Lime */
+  --accent: #3ab659;
+  --accent-hover: #18a847;
+  --accent-soft: #e3faed;
+  --accent-ink: #137632;
+
+  --lime: #79b853;
+  --lime-ink: #3c6e1e;
+
+  --banner-green: #59b96c;
+  --banner-green-deep: #48a75b;
+
+  /* Secondary Accents from iSpring */
+  --blue: #0085d7;
+  --blue-soft: #e8f4fd;
+  --blue-ink: #0066a6;
+
+  --gold: #79b853;
+  --gold-soft: #eef8e6;
+  --gold-ink: #3f7121;
+
+  --lavender-soft: #f0eaff;
+  --lavender-ink: #5c3da3;
+
+  --success: #18a847;
+  --success-soft: #e3faed;
+  --success-ink: #137632;
+
+  --warning: #d97706;
+  --warning-soft: #fef3c7;
+  --warning-ink: #92400e;
+
+  --danger: #dc2626;
+  --danger-soft: #fee2e2;
+  --danger-ink: #991b1b;
+
+  /* Typography */
+  --font-heading: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing scale (4px base) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-btn: 8px;
+  --radius-card: 12px;
+  --radius-dialog: 14px;
+  --radius-pill: 999px;
+
+  /* Elevation (iSpring soft airy shadows) */
+  --shadow-card: 0 4px 18px rgba(22, 28, 36, 0.05);
+  --shadow-card-hover: 0 12px 28px rgba(22, 28, 36, 0.10);
+  --shadow-dialog: 0 22px 54px -12px rgba(22, 28, 36, 0.22);
+  --shadow-toast: 0 10px 28px -6px rgba(22, 28, 36, 0.20);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-mid: 220ms;
+}
